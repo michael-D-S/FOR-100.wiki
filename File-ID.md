@@ -7,3 +7,5 @@
 
 ![image](https://github.com/user-attachments/assets/e096b966-28b8-4331-ba59-585d491c0600)
 
+> This is program cannot be run in DOS mode = .exe
+
